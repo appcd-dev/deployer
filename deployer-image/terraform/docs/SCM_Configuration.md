@@ -44,8 +44,8 @@ Copy the application client and secret, Use the template [shown here](../env/sam
 scm_configuration = {
   scm_type = "gitlab"
   gitlab_config = {
-    client_id     = "6aa18c2705005d1306db4f30a527079d58e773a6526742762b0678e7e567c1c7"
-    client_secret = "gloas-583ad0312c39821d87b26e26412e007fa289bf79e533502ed0d90ff7bddaa0c3"
+    client_id     = "<your-gitlab-application-id>"
+    client_secret = "<your-gitlab-application-secret>"
   }
 }
 ```
